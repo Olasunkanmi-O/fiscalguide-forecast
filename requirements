@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+pandas
+prophet
+sqlalchemy
+psycopg2-binary
